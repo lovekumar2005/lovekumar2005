@@ -13,9 +13,6 @@
 <a href="https://www.linkedin.com/in/love-kumar-23866a292/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="https://www.fiverr.com/s/Eg3jGb0">
-  <img src="https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=flat-square&logo=fiverr&logoColor=white" alt="Fiverr"/>
-</a>
 <a href="https://www.upwork.com/freelancers/~0107954c18ad421b7e">
   <img src="https://img.shields.io/badge/Upwork-Hire%20Me-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Upwork"/>
 </a>
